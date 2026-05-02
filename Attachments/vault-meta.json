@@ -1,0 +1,6 @@
+﻿{
+  "name": "Flint Test Vault",
+  "purpose": "Demo data for Flint",
+  "features": ["markdown", "wikilinks", "graph", "attachments", "git-sync"],
+  "readOnly": true
+}
